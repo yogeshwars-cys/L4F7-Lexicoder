@@ -1,0 +1,212 @@
+{
+  "document": "meera_raghunathan_personal_notes.md",
+  "words": 27050,
+  "expected_chunks": 121,
+  "window": 256,
+  "overlap": 32,
+  "needles": [
+    {
+      "question": "When is my sister's wedding?",
+      "answer": "7 February 2027 in Madurai",
+      "evidence": "Divya's wedding is fixed for 7 February 2027 in Madurai; the reception will be the next evening in Chennai.",
+      "chunks": [
+        2
+      ]
+    },
+    {
+      "question": "What medication am I allergic to?",
+      "answer": "Amoxicillin (penicillin family)",
+      "evidence": "Note for any doctor: I had a rash and swelling from amoxicillin in 2019, so the penicillin family is off the list for me.",
+      "chunks": [
+        7
+      ]
+    },
+    {
+      "question": "What is the Wi-Fi password at the Coorg homestay?",
+      "answer": "misty-cardamom-42",
+      "evidence": "The homestay host in Coorg wrote the Wi-Fi password on the fridge: misty-cardamom-42 (network name MistyHills_Guest).",
+      "chunks": [
+        12
+      ]
+    },
+    {
+      "question": "What is the gate code for Amma's apartment?",
+      "answer": "4 7 1 9 then the bell icon",
+      "evidence": "Amma's building changed the entry system: press 4 7 1 9 and then the bell icon, the old key fob no longer works.",
+      "chunks": [
+        17
+      ]
+    },
+    {
+      "question": "How much is the monthly SIP and in which fund?",
+      "answer": "INR 25,000 into the Northstar Flexi Cap fund",
+      "evidence": "Set up the monthly SIP: INR 25,000 on the 5th of every month into the Northstar Flexi Cap fund (a made-up fund name for these notes).",
+      "chunks": [
+        22
+      ]
+    },
+    {
+      "question": "What is my therapist's advice about sleep?",
+      "answer": "No screens after 10:30 pm and a fixed 6:45 am wake time",
+      "evidence": "Session notes: the therapist wants me to keep screens off after 10:30 pm and hold a fixed 6:45 am wake time, weekends included.",
+      "chunks": [
+        26
+      ]
+    },
+    {
+      "question": "Which school did Ishaan get admission to?",
+      "answer": "Greenwood Montessori, starting June 2027",
+      "evidence": "Ishaan's admission is confirmed at Greenwood Montessori for the June 2027 intake; the first term fee is due in March.",
+      "chunks": [
+        31
+      ]
+    },
+    {
+      "question": "How much is my annual base salary?",
+      "answer": "INR 34,80,000",
+      "evidence": "The revised offer letter confirmed my base pay at INR 34,80,000 a year, paid monthly, with the next review due every April.",
+      "chunks": [
+        36
+      ]
+    },
+    {
+      "question": "What was my last HbA1c result?",
+      "answer": "5.4 percent",
+      "evidence": "Annual health check results: HbA1c 5.4 percent, vitamin D low at 18 ng/mL so the doctor started a weekly supplement.",
+      "chunks": [
+        41
+      ]
+    },
+    {
+      "question": "What is the name of the landlord and how much is rent?",
+      "answer": "Mr. Rakesh Bhandari, INR 58,000 per month",
+      "evidence": "Lease renewed with our landlord Mr. Rakesh Bhandari at INR 58,000 per month, with a 5 percent increase allowed after 11 months.",
+      "chunks": [
+        46
+      ]
+    },
+    {
+      "question": "What is my frequent flyer tier and number?",
+      "answer": "Gold tier, SKY-TEST-558201",
+      "evidence": "Airline status upgraded to Gold tier this year, membership SKY-TEST-558201; lounge access now includes one guest.",
+      "chunks": [
+        50
+      ]
+    },
+    {
+      "question": "What is my blood group?",
+      "answer": "B positive",
+      "evidence": "Blood donation camp at the office — the card says my blood group is B positive; next eligible donation after three months.",
+      "chunks": [
+        55
+      ]
+    },
+    {
+      "question": "Who is the budget owner for Project Lighthouse?",
+      "answer": "Farhan Siddiqui",
+      "evidence": "For anything above the approved envelope on Lighthouse, Farhan Siddiqui is the budget owner and signs off, not the delivery lead.",
+      "chunks": [
+        60
+      ]
+    },
+    {
+      "question": "What is the Lighthouse approved budget?",
+      "answer": "INR 2.6 crore",
+      "evidence": "Finance finally approved the Lighthouse envelope at INR 2.6 crore including a 12 percent contingency line.",
+      "chunks": [
+        65
+      ]
+    },
+    {
+      "question": "When does my passport expire?",
+      "answer": "11 March 2031",
+      "evidence": "Renewed passport arrived today — document number Z9XT-TEST-4471 (not a real number, obviously), valid until 11 March 2031.",
+      "chunks": [
+        70
+      ]
+    },
+    {
+      "question": "Where did I park the car at the airport?",
+      "answer": "Level P3, bay C-118",
+      "evidence": "Left the car at the airport multi-level: level P3, bay C-118, near the lift lobby with the blue pillars.",
+      "chunks": [
+        74,
+        75
+      ]
+    },
+    {
+      "question": "What did I lend Arjun and when will he return it?",
+      "answer": "INR 45,000, to be returned by 31 December 2026",
+      "evidence": "Transferred INR 45,000 to my cousin Arjun for his course fee; he promised to pay it back by 31 December 2026.",
+      "chunks": [
+        79
+      ]
+    },
+    {
+      "question": "What is my notice period at Halcyon Freight?",
+      "answer": "60 days",
+      "evidence": "Clause 14 of my Halcyon Freight employment agreement says either side must give 60 days' written notice, and garden leave can be applied for the last 30 of those days.",
+      "chunks": [
+        84
+      ]
+    },
+    {
+      "question": "When is the car insurance renewal due?",
+      "answer": "2 February 2027",
+      "evidence": "Car insurance with Nirvana General (policy NG-FAKE-99231) renews on 2 February 2027; last year's premium was INR 21,450.",
+      "chunks": [
+        89
+      ]
+    },
+    {
+      "question": "Which vendor failed the security audit?",
+      "answer": "PortLink Logistics",
+      "evidence": "Security audit summary: PortLink Logistics failed on encryption at rest and shared admin accounts, so onboarding them is paused.",
+      "chunks": [
+        94
+      ]
+    },
+    {
+      "question": "What was decided about Project Lighthouse's launch date?",
+      "answer": "Moved from 1 November to 19 November 2026",
+      "evidence": "Lighthouse steering call: we agreed to push the customer launch from 1 November to 19 November 2026 because the customs-API certification slipped.",
+      "chunks": [
+        98,
+        99
+      ]
+    },
+    {
+      "question": "What is my dentist's name and when is the next appointment?",
+      "answer": "Dr. Kavya Iyer, 14 October 2026 at 9:30",
+      "evidence": "Booked a follow-up with Dr. Kavya Iyer at BrightSmile Dental for the cracked molar: 14 October 2026, 9:30 in the morning.",
+      "chunks": [
+        103,
+        104
+      ]
+    },
+    {
+      "question": "What is the plan for the half marathon?",
+      "answer": "Bengaluru half marathon on 23 November 2026, target 2:05",
+      "evidence": "Signed up for the Bengaluru half marathon on 23 November 2026; the training plan aims for a finish around 2 hours 5 minutes.",
+      "chunks": [
+        108
+      ]
+    },
+    {
+      "question": "What is the recipe secret for Paati's rasam?",
+      "answer": "A pinch of roasted fenugreek and tamarind soaked for 20 minutes",
+      "evidence": "Paati's rasam trick, finally written down: soak the tamarind for exactly 20 minutes and finish with a pinch of roasted fenugreek powder.",
+      "chunks": [
+        113
+      ]
+    },
+    {
+      "question": "What is my employee ID?",
+      "answer": "HF-EMP-TEST-20417",
+      "evidence": "HR portal login uses employee ID HF-EMP-TEST-20417; the laptop asset tag is on the sticker under the hinge.",
+      "chunks": [
+        118
+      ]
+    }
+  ]
+}
